@@ -1,0 +1,12 @@
+#### Aşağıdakşi kodda standart çıkış akımına tam olarak en yazılır?
+
+#include <stdio.h>
+
+int main(void)
+{
+	int day = 8;
+	int month = 12;
+	int year = 2026;
+
+	printf("%02d/%02d/%04d\n", day, month, year);
+}
